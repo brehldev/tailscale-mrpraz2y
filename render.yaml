@@ -1,6 +1,7 @@
 services:
   - type: worker
     name: render-subnet-router
+    region: virginia
     env: docker
     autoDeploy: false
     envVars:
@@ -14,4 +15,4 @@ services:
       name: tailscale-state
       mountPath: /var/lib/tailscale
       sizeGB: 1
-
+      
